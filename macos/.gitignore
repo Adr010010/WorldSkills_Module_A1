@@ -1,0 +1,19 @@
+# Flutter-related
+**/Flutter/ephemeral/
+**/Pods/
+
+# Xcode-related
+**/dgph
+**/xcuserdata/
+
+# Sensitive files
+.env
+.env.local
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+secrets.json
+config.json
+credentials.json

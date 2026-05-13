@@ -1,0 +1,10 @@
+flutter/ephemeral
+
+# Sensitive files
+.env
+.env.local
+*.pem
+*.key
+secrets.json
+config.json
+credentials.json
